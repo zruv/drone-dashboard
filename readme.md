@@ -4,35 +4,35 @@ Welcome to the official guide for **sub-zero v1.2**, a high-performance, minimal
 
 ---
 
-## 1. Project Philosophy
+<!-- ## Project Philosophy
 Sub-zero was built to bridge the gap between complex MAVLink data and a clean, tactical user interface. It focuses on:
 *   **Real-time Response:** Near-instant updates for flight modes and critical telemetry.
 *   **Tactical Aesthetics:** A charcoal `#282828` background with a multi-color coding system for data categorization.
-*   **Terminal Simulation:** Every module is encapsulated in a "Linux Terminal" window with custom title bars and console styling.
+*   **Terminal Simulation:** Every module is encapsulated in a "Linux Terminal" window with custom title bars and console styling. -->
 
 ---
 
-## 2. Feature Overview
+## Feature Overview
 
-### 📡 Core Telemetry (Top Row)
+### Core Telemetry (Top Row)
 *   **Energy & Power (Amber):** Live battery percentage, total current consumption, and precise voltage monitoring.
 *   **GPS Constellation (Emerald):** Tracking of satellite count, GPS Fix type (3D Fix, DGPS, etc.), and precision (HDOP).
 *   **AHRS & IMU (Red):** Artificial horizon visualizer with real-time Roll and Pitch indicators.
 *   **Vibration Analysis (Red):** Live graph-style bars monitoring X, Y, and Z vibration levels to detect sensor noise or mechanical issues.
 
-### 🗺️ Tactical Navigation (Bottom Row)
+### Tactical Navigation (Bottom Row)
 *   **Integrated Map (Cyan):** A custom-themed OpenStreetMap that follows the drone's GPS coordinates in real-time. Includes overlays for Heading and GPS coordinates.
 *   **Mission Control (Cyan):** Advanced calculations including:
     *   **Home Distance:** 3D distance from takeoff point.
     *   **WP Distance:** Distance to the next waypoint.
     *   **Wind Estimator:** Live wind speed estimation in m/s.
 
-### 💻 System Logs
+### System Logs
 *   **Live Stream:** A console-style window showing a summary of incoming MAVLink packets, ground speed, and barometric altitude.
 
 ---
 
-## 3. Technical Architecture
+## Technical Architecture
 
 The system operates using a three-tier bridge:
 
@@ -48,7 +48,7 @@ The system operates using a three-tier bridge:
 
 ---
 
-## 4. Operational Instructions
+## Operational Instructions
 
 ### Starting the System
 1.  **MAVProxy:** Start your link and forward it to the local port:
