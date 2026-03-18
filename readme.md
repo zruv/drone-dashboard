@@ -64,11 +64,11 @@ The system operates using a three-tier bridge:
     npm run dev
     ```
 
-### Terminal Color Coding
+<!-- ### Terminal Color Coding
 *   **Red:** Critical / Motion / Sensors
 *   **Amber:** Power / Battery
 *   **Emerald:** Health / Connection
-*   **Cyan:** Navigation / Map
+*   **Cyan:** Navigation / Map -->
 
 ---
 
