@@ -1,6 +1,8 @@
 # sub-zero v1.2 | Tactical Drone Dashboard
 
-Welcome to the official guide for **sub-zero v1.2**, a high-performance, minimalist drone telemetry dashboard designed to look and feel like a multi-window Linux terminal environment.
+Welcome to the official guide for **sub-zero v1.2**, a high-performance, minimalist drone telemetry dashboard.
+
+---
 
 ## 1. Project Philosophy
 Sub-zero was built to bridge the gap between complex MAVLink data and a clean, tactical user interface. It focuses on:
