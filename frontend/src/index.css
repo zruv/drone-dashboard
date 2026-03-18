@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-subzero-bg: #1a1a1a; 
+  --color-subzero-card: #0c0c0c;
+  --color-subzero-text: #e2e8f0;
+  
+  /* Tactical Palette */
+  --color-t-red: #f43f5e;    /* Critical / AHRS */
+  --color-t-amber: #f59e0b;  /* Power / Battery */
+  --color-t-emerald: #10b981;/* GPS / Link */
+  --color-t-cyan: #06b6d4;   /* Nav / Altitude */
+}
+
+@layer base {
+  body {
+    @apply bg-subzero-bg text-subzero-text font-mono overflow-hidden text-sm;
+  }
+}
+
+.terminal-window {
+  @apply bg-subzero-card border border-zinc-800 rounded-sm shadow-2xl overflow-hidden flex flex-col;
+}
+
+.terminal-header {
+  @apply bg-zinc-900 px-4 py-1.5 flex items-center justify-between border-b border-zinc-800;
+}
+
+.terminal-dot {
+  @apply w-2.5 h-2.5 rounded-full mx-1 opacity-40;
+}
+
+.terminal-content {
+  @apply p-6 overflow-y-auto font-mono text-sm leading-relaxed;
+}
+
+/* Map specific styling */
+.leaflet-container {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(85%);
+  background: #000 !important;
+}
+
+.link-ok { @apply text-t-emerald font-bold; }
+.link-lost { @apply text-t-red font-bold animate-pulse; }
